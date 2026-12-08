@@ -28,7 +28,7 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  - Notion 简约风格
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  - 适配深色模式
-<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  - 使用 <a href="https://www.crestify.com/">Crestify </a>、<a href="https://microlink.io/">Microlink </a>提取网页信息</p>
+<p>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  - 直接读取网页的 Open Graph 信息生成卡片，无需第三方服务；页面禁止直接抓取时自动改用 <a href="https://www.crestify.com/">Crestify </a>、<a href="https://microlink.io/">Microlink </a></p>
 <h2 align="center"></h2>
 <p align="center"><img src="https://github.com/x-Ai/obsidian-nifty-links/assets/5061489/3ff256d1-9f1b-4a5f-9ab7-4f1012c90981"></p>
 

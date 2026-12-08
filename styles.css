@@ -149,3 +149,8 @@ body.nifty-links-fixed-width .markdown-reading-view .nifty-link-card-container {
   max-width: 100%;
   box-sizing: border-box;
 }
+
+.nifty-link-notice-detail {
+  font-size: var(--font-smaller);
+  opacity: 0.85;
+}
